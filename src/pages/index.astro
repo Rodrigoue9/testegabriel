@@ -1,0 +1,551 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/global.css';
+import FaqAccordion from '../components/FaqAccordion';
+import MobileCta from '../components/MobileCta';
+import {
+  BookOpen, CheckCircle, Shield, Star, Zap, Target, TrendingUp,
+  Users, Award, Gift, Clock, ArrowRight, ChevronRight,
+  AlertTriangle, XCircle, Sparkles, Crown, Lock, Mail, Phone
+} from 'lucide-react';
+---
+
+<Layout title="PDF Gabriel — Domine Vendas e Multiplique seus Resultados em 30 Dias">
+
+  <!-- ==================== HEADER STICKY ==================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass border-b border-gold/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-18 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 group">
+        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center">
+          <span class="text-dark-950 font-black text-sm">PG</span>
+        </div>
+        <span class="text-lg font-bold text-white hidden sm:block">PDF <span class="text-gradient-gold">Gabriel</span></span>
+      </a>
+      <a
+        href="#oferta"
+        class="btn-cta px-5 py-2.5 md:px-6 md:py-3 text-xs md:text-sm tracking-wide animate-pulse-glow"
+      >
+        QUERO GARANTIR MINHA CÓPIA
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="hero" class="relative min-h-screen flex items-center pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden">
+    <!-- Background gradient blobs -->
+    <div class="absolute top-1/4 -left-32 w-96 h-96 bg-gold/5 rounded-full blur-[128px] pointer-events-none"></div>
+    <div class="absolute bottom-1/4 -right-32 w-96 h-96 bg-neon/5 rounded-full blur-[128px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+      <!-- Copy Column -->
+      <div class="order-2 md:order-1 text-center md:text-left">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/10 border border-gold/20 text-gold text-xs font-semibold tracking-wider mb-6 md:mb-8">
+          <Sparkles className="w-3.5 h-3.5" />
+          NOVIDADE • VERSÃO 2.0 ATUALIZADA
+        </div>
+
+        <!-- Headline -->
+        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-[1.1] mb-6">
+          Como <span class="text-gradient-gold">Dominar Vendas</span> e Multiplicar seus Resultados em <span class="text-neon">30 Dias</span>
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="text-base md:text-lg text-dark-400 leading-relaxed mb-8 max-w-lg mx-auto md:mx-0">
+          O método passo a passo que já ajudou <strong class="text-white">+1.500 iniciantes</strong> a saírem do zero e construírem uma
+          máquina previsível de vendas — <strong class="text-white">mesmo sem experiência</strong> e sem precisar ser "bom de lábia".
+        </p>
+
+        <!-- CTA -->
+        <a
+          href="#oferta"
+          class="btn-cta inline-flex items-center gap-3 px-8 py-4 md:px-10 md:py-5 text-base md:text-lg tracking-wide mb-6"
+        >
+          SIM, QUERO BAIXAR O GUIA AGORA
+          <ArrowRight className="w-5 h-5" />
+        </a>
+
+        <!-- Trust badges -->
+        <div class="flex flex-col sm:flex-row items-center gap-3 text-sm text-dark-400">
+          <div class="flex items-center gap-1 stars text-lg">
+            ★★★★★
+          </div>
+          <span>4.9/5 — Avaliado por <strong class="text-white">+847 alunos</strong></span>
+        </div>
+        <div class="flex items-center justify-center md:justify-start gap-4 mt-3 text-xs text-dark-600">
+          <span class="flex items-center gap-1"><Shield className="w-3.5 h-3.5 text-neon" /> Compra Segura</span>
+          <span class="flex items-center gap-1"><Clock className="w-3.5 h-3.5 text-neon" /> Acesso Imediato</span>
+          <span class="flex items-center gap-1"><Lock className="w-3.5 h-3.5 text-neon" /> 7 Dias de Garantia</span>
+        </div>
+      </div>
+
+      <!-- Book Mockup Column -->
+      <div class="order-1 md:order-2 flex justify-center">
+        <div class="relative animate-float">
+          <!-- Glow behind book -->
+          <div class="absolute inset-0 bg-gradient-to-r from-gold/20 to-gold/10 rounded-2xl blur-[60px] scale-110"></div>
+          <!-- Book mockup -->
+          <div class="relative glow-book rounded-2xl overflow-hidden" style="perspective: 1000px; transform: rotateY(-5deg) rotateX(2deg);">
+            <div class="w-64 sm:w-72 md:w-80 aspect-[3/4] bg-gradient-to-br from-dark-800 to-dark-900 rounded-2xl border border-gold/20 p-8 flex flex-col justify-between relative overflow-hidden">
+              <!-- Book spine effect -->
+              <div class="absolute left-0 top-0 bottom-0 w-4 bg-gradient-to-r from-gold/30 to-transparent"></div>
+              <!-- Top badge -->
+              <div>
+                <div class="inline-flex items-center gap-1 px-3 py-1 bg-gold/10 rounded-full text-gold text-[10px] font-bold tracking-wider mb-4">
+                  <Crown className="w-3 h-3" /> BEST-SELLER
+                </div>
+                <h3 class="text-2xl sm:text-3xl font-black text-white leading-tight">PDF<br/><span class="text-gradient-gold">Gabriel</span></h3>
+                <p class="text-xs text-dark-400 mt-2">O Método Completo de Vendas</p>
+              </div>
+              <!-- Bottom -->
+              <div>
+                <div class="h-px bg-gradient-to-r from-gold/30 to-transparent mb-4"></div>
+                <div class="flex items-center gap-2">
+                  <div class="w-8 h-8 rounded-full bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center">
+                    <span class="text-dark-950 font-black text-[10px]">G</span>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold text-white">Gabriel</p>
+                    <p class="text-[10px] text-dark-400">Autor & Mentor</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Decorative elements -->
+              <div class="absolute top-0 right-0 w-32 h-32 bg-gold/5 rounded-full blur-[40px]"></div>
+              <div class="absolute bottom-0 right-0 w-24 h-24 bg-neon/5 rounded-full blur-[30px]"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROVA SOCIAL TICKER ==================== -->
+  <section class="relative py-5 bg-dark-900/80 border-y border-dark-700/50 overflow-hidden">
+    <div class="ticker-track">
+      {[1, 2].map(() => (
+        <div class="flex items-center gap-8 md:gap-14 px-4">
+          <span class="flex items-center gap-2 text-dark-400 text-sm whitespace-nowrap font-medium">
+            <Users className="w-4 h-4 text-gold" /> +1.500 profissionais utilizando
+          </span>
+          <span class="text-dark-700">•</span>
+          <span class="flex items-center gap-2 text-dark-400 text-sm whitespace-nowrap font-medium">
+            <Star className="w-4 h-4 text-gold" /> 4.9 estrelas de avaliação
+          </span>
+          <span class="text-dark-700">•</span>
+          <span class="flex items-center gap-2 text-dark-400 text-sm whitespace-nowrap font-medium">
+            <TrendingUp className="w-4 h-4 text-neon" /> Resultados comprovados em 30 dias
+          </span>
+          <span class="text-dark-700">•</span>
+          <span class="flex items-center gap-2 text-dark-400 text-sm whitespace-nowrap font-medium">
+            <Award className="w-4 h-4 text-gold" /> Método validado por especialistas
+          </span>
+          <span class="text-dark-700">•</span>
+          <span class="flex items-center gap-2 text-dark-400 text-sm whitespace-nowrap font-medium">
+            <Zap className="w-4 h-4 text-neon" /> Acesso imediato após a compra
+          </span>
+          <span class="text-dark-700 mr-8 md:mr-14">•</span>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- ==================== A DOR (PROBLEMATIZAÇÃO) ==================== -->
+  <section id="problema" class="py-20 md:py-28 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section title -->
+      <div class="text-center mb-14 md:mb-16">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-danger/10 text-danger text-xs font-semibold tracking-wider mb-4">
+          VOCÊ SE IDENTIFICA?
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+          Você também <span class="text-danger">se sente assim</span>?
+        </h2>
+        <p class="text-dark-400 text-base md:text-lg max-w-2xl mx-auto">
+          Se alguma dessas situações parece familiar, saiba que você não está sozinho — e que existe uma saída.
+        </p>
+      </div>
+
+      <!-- Pain Cards Grid -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="glass-card rounded-2xl p-7 md:p-8 group hover:border-danger/20 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-danger/10 flex items-center justify-center mb-5">
+            <XCircle className="w-6 h-6 text-danger" />
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">Tenta vender, mas ninguém compra</h3>
+          <p class="text-dark-400 text-sm leading-relaxed">
+            Você já tentou de tudo — postou nas redes, mandou mensagens, ofereceu desconto — mas as vendas simplesmente
+            <strong class="text-dark-300">não acontecem</strong>. Parece que você é invisível para os clientes.
+          </p>
+        </div>
+        <!-- Card 2 -->
+        <div class="glass-card rounded-2xl p-7 md:p-8 group hover:border-danger/20 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-danger/10 flex items-center justify-center mb-5">
+            <AlertTriangle className="w-6 h-6 text-danger" />
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">Medo de parecer "vendedor chato"</h3>
+          <p class="text-dark-400 text-sm leading-relaxed">
+            Você sabe que precisa vender para sobreviver, mas tem medo de incomodar as pessoas. Resultado?
+            <strong class="text-dark-300">Fica parado</strong>, esperando os clientes virem até você — e eles nunca vêm.
+          </p>
+        </div>
+        <!-- Card 3 -->
+        <div class="glass-card rounded-2xl p-7 md:p-8 group hover:border-danger/20 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-danger/10 flex items-center justify-center mb-5">
+            <XCircle className="w-6 h-6 text-danger" />
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">Assiste outros crescerem e se sente para trás</h3>
+          <p class="text-dark-400 text-sm leading-relaxed">
+            Vê colegas e concorrentes faturando alto enquanto você continua no mesmo lugar. Começa a duvidar de si mesmo e pensa:
+            <strong class="text-dark-300">"Será que vendas não é pra mim?"</strong>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl mx-auto"></div>
+
+  <!-- ==================== A SOLUÇÃO (O PRODUTO) ==================== -->
+  <section id="solucao" class="py-20 md:py-28 relative">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-gold/3 rounded-full blur-[200px] pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center mb-14 md:mb-16">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-neon/10 text-neon text-xs font-semibold tracking-wider mb-4">
+          A SOLUÇÃO
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+          Apresentando: <span class="text-gradient-gold">O Método PDF Gabriel</span>
+        </h2>
+        <p class="text-dark-400 text-base md:text-lg max-w-2xl mx-auto">
+          O sistema comprovado que transforma iniciantes em vendedores confiantes — sem scripts decorados, sem técnicas manipuladoras.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <!-- Benefits List -->
+        <div class="space-y-5">
+          {[
+            { title: "O segredo dos 3 primeiros segundos", desc: "A técnica que prende a atenção do cliente antes mesmo dele pensar em dizer 'não'. Funciona presencialmente e online." },
+            { title: "Como criar urgência genuína (sem mentir)", desc: "Descubra como fazer o cliente agir AGORA sem usar gatilhos falsos que queimam sua reputação." },
+            { title: "O roteiro de venda de 5 etapas infalível", desc: "Copie e cole esta estrutura em qualquer oferta e veja suas conversões dobrarem — testado em +47 nichos diferentes." },
+            { title: "Como vender pelo WhatsApp sem ser ignorado", desc: "O modelo de mensagem que gera respostas em menos de 2 horas. Esqueça áudios intermináveis que ninguém ouve." },
+            { title: "A mentalidade do vendedor de R$ 10k/mês", desc: "Os 3 bloqueios mentais que impedem 97% dos iniciantes de vender — e como eliminar cada um deles hoje." },
+          ].map((item) => (
+            <div class="flex gap-4 group">
+              <div class="flex-shrink-0 w-7 h-7 rounded-full bg-neon/10 flex items-center justify-center mt-0.5">
+                <CheckCircle className="w-4 h-4 text-neon" />
+              </div>
+              <div>
+                <h4 class="font-bold text-white group-hover:text-gold transition-colors">{item.title}</h4>
+                <p class="text-sm text-dark-400 mt-1 leading-relaxed">{item.desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <!-- Product Display -->
+        <div class="flex justify-center">
+          <div class="relative">
+            <div class="absolute inset-0 bg-gradient-to-r from-gold/10 to-neon/10 rounded-2xl blur-[40px] scale-110"></div>
+            <div class="relative glass-card rounded-2xl p-8 md:p-10 text-center">
+              <div class="w-48 sm:w-56 mx-auto aspect-[3/4] bg-gradient-to-br from-dark-800 to-dark-900 rounded-xl border border-gold/20 mb-6 flex flex-col items-center justify-center p-6 relative overflow-hidden">
+                <div class="absolute left-0 top-0 bottom-0 w-3 bg-gradient-to-r from-gold/30 to-transparent"></div>
+                <BookOpen className="w-10 h-10 text-gold mb-3" />
+                <p class="text-white font-black text-lg">PDF Gabriel</p>
+                <p class="text-gold text-xs font-semibold mt-1">Edição Completa</p>
+                <div class="absolute top-0 right-0 w-20 h-20 bg-gold/5 rounded-full blur-[30px]"></div>
+              </div>
+              <p class="text-sm text-dark-400">
+                <strong class="text-white">+180 páginas</strong> de conteúdo prático
+              </p>
+              <p class="text-xs text-dark-600 mt-1">PDF digital • Acesso vitalício</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl mx-auto"></div>
+
+  <!-- ==================== MÓDULOS / CAPÍTULOS ==================== -->
+  <section id="modulos" class="py-20 md:py-28 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 md:mb-16">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-gold/10 text-gold text-xs font-semibold tracking-wider mb-4">
+          CONTEÚDO COMPLETO
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+          O que você vai <span class="text-gradient-gold">aprender</span>
+        </h2>
+        <p class="text-dark-400 text-base md:text-lg max-w-2xl mx-auto">
+          5 capítulos estratégicos para você sair do completo zero e se tornar um vendedor de alta performance.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-5xl mx-auto">
+        {[
+          { num: "01", title: "Mentalidade de Vendedor", desc: "Destrua os bloqueios que te impedem de vender. Reprograme sua mente para o sucesso em vendas.", icon: "🧠" },
+          { num: "02", title: "O Método de Prospecção Magnética", desc: "Atraia clientes qualificados em vez de perseguir pessoas desinteressadas. Tráfego orgânico e pago.", icon: "🧲" },
+          { num: "03", title: "Roteiro de Abordagem Infalível", desc: "Scripts prontos para abordar clientes no WhatsApp, Instagram, e-mail e presencialmente.", icon: "📋" },
+          { num: "04", title: "A Arte do Fechamento", desc: "Técnicas de fechamento que eliminam objeções e fazem o cliente dizer 'sim' naturalmente.", icon: "🎯" },
+          { num: "05", title: "Escalando para R$ 10k/mês", desc: "O plano de 30 dias para criar um sistema previsível de vendas que funciona no automático.", icon: "🚀" },
+        ].map((module) => (
+          <div class="glass-card rounded-2xl p-6 md:p-7 group hover:border-gold/20 transition-all duration-300 relative overflow-hidden">
+            <div class="absolute top-0 right-0 text-6xl font-black text-white/[0.02] leading-none select-none pointer-events-none">{module.num}</div>
+            <div class="text-3xl mb-4">{module.icon}</div>
+            <div class="flex items-center gap-2 mb-3">
+              <span class="text-xs font-bold text-gold tracking-widest">CAPÍTULO {module.num}</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2 group-hover:text-gold transition-colors">{module.title}</h3>
+            <p class="text-sm text-dark-400 leading-relaxed">{module.desc}</p>
+          </div>
+        ))}
+        <!-- Extra Card -->
+        <div class="glass-card rounded-2xl p-6 md:p-7 border-gold/20 bg-gradient-to-br from-gold/5 to-transparent relative overflow-hidden flex flex-col justify-center items-center text-center">
+          <Gift className="w-8 h-8 text-gold mb-3" />
+          <h3 class="text-lg font-bold text-white mb-2">+ Bônus Exclusivos</h3>
+          <p class="text-sm text-dark-400">Materiais complementares inclusos gratuitamente na sua compra.</p>
+          <a href="#bonus" class="flex items-center gap-1 text-gold text-sm font-semibold mt-3 hover:underline">
+            Ver bônus <ChevronRight className="w-4 h-4" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl mx-auto"></div>
+
+  <!-- ==================== BÔNUS EXCLUSIVOS ==================== -->
+  <section id="bonus" class="py-20 md:py-28 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 md:mb-16">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-gold/10 text-gold text-xs font-semibold tracking-wider mb-4">
+          BÔNUS GRATUITOS
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+          Bônus <span class="text-gradient-gold">Exclusivos</span> (Grátis)
+        </h2>
+        <p class="text-dark-400 text-base md:text-lg max-w-2xl mx-auto">
+          Ao garantir sua cópia hoje, você leva esses 3 materiais extras <strong class="text-white">sem pagar nada a mais</strong>.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        {[
+          {
+            title: "Checklist de Prospecção Diária",
+            original: "R$ 67,00",
+            desc: "A rotina exata de 30 minutos/dia que gera no mínimo 5 novos leads qualificados. Copie e execute.",
+            icon: "📝"
+          },
+          {
+            title: "Pack de 50 Scripts de WhatsApp",
+            original: "R$ 97,00",
+            desc: "Mensagens prontas para cada etapa da venda: abordagem, follow-up, fechamento e pós-venda.",
+            icon: "💬"
+          },
+          {
+            title: "Masterclass: Vendas pelo Instagram",
+            original: "R$ 147,00",
+            desc: "Aula gravada de 2h sobre como transformar seguidores em clientes usando stories e DMs.",
+            icon: "🎥"
+          },
+        ].map((bonus) => (
+          <div class="glass-card rounded-2xl p-7 md:p-8 text-center group hover:border-gold/20 transition-all duration-300 relative overflow-hidden">
+            <div class="absolute top-3 right-3">
+              <span class="inline-block px-2 py-0.5 bg-neon/10 text-neon text-[10px] font-bold tracking-wider rounded-full">GRÁTIS</span>
+            </div>
+            <div class="text-4xl mb-4">{bonus.icon}</div>
+            <h3 class="text-base font-bold text-white mb-3">{bonus.title}</h3>
+            <p class="text-sm text-dark-400 leading-relaxed mb-4">{bonus.desc}</p>
+            <div>
+              <span class="text-dark-600 line-through text-sm">De {bonus.original}</span>
+              <span class="block text-neon font-black text-lg">por R$ 0,00</span>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div class="text-center mt-8">
+        <p class="text-dark-400 text-sm">
+          Valor total dos bônus: <span class="line-through text-dark-600">R$ 311,00</span> — <strong class="text-neon">Todos inclusos gratuitamente</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl mx-auto"></div>
+
+  <!-- ==================== SOBRE O AUTOR ==================== -->
+  <section id="autor" class="py-20 md:py-28 relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="glass-card rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 md:gap-12">
+        <!-- Author Photo -->
+        <div class="flex-shrink-0">
+          <div class="w-32 h-32 md:w-40 md:h-40 rounded-full bg-gradient-to-br from-gold to-gold-dark p-1">
+            <div class="w-full h-full rounded-full bg-dark-900 flex items-center justify-center">
+              <span class="text-4xl md:text-5xl font-black text-gradient-gold">G</span>
+            </div>
+          </div>
+        </div>
+        <!-- Author Bio -->
+        <div class="text-center md:text-left">
+          <span class="inline-block px-3 py-1 rounded-full bg-gold/10 text-gold text-xs font-semibold tracking-wider mb-4">SOBRE O AUTOR</span>
+          <h3 class="text-2xl md:text-3xl font-black text-white mb-4">Gabriel</h3>
+          <p class="text-dark-400 leading-relaxed mb-4">
+            Especialista em vendas com <strong class="text-white">+8 anos de experiência</strong> no mercado digital. Já ajudou mais de
+            <strong class="text-white">1.500 pessoas</strong> a dominarem a arte de vender e construírem negócios lucrativos do zero.
+          </p>
+          <p class="text-dark-400 leading-relaxed">
+            Mentor de vendas reconhecido, criou o Método PDF Gabriel para simplificar o que funciona e eliminar o que não funciona.
+            Sua missão: <strong class="text-gold">provar que qualquer pessoa pode aprender a vender</strong>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl mx-auto"></div>
+
+  <!-- ==================== OFERTA IRRESISTÍVEL (PRICING) ==================== -->
+  <section id="oferta" class="py-20 md:py-28 relative">
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-neon/5 rounded-full blur-[200px] pointer-events-none"></div>
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center mb-12">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-neon/10 text-neon text-xs font-semibold tracking-wider mb-4">
+          OFERTA ESPECIAL DE LANÇAMENTO
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+          Garanta sua cópia por um <span class="text-neon">preço irrisório</span>
+        </h2>
+        <p class="text-dark-400 text-base md:text-lg">
+          Apenas para os <strong class="text-white">primeiros 100 compradores</strong> do lote de lançamento.
+        </p>
+      </div>
+
+      <!-- Pricing Card -->
+      <div class="relative max-w-lg mx-auto">
+        <div class="absolute inset-0 bg-gradient-to-r from-gold/20 to-neon/20 rounded-3xl blur-[30px] scale-105"></div>
+        <div class="relative glass rounded-3xl border-gold/20 p-8 md:p-10 text-center overflow-hidden">
+          <!-- Top ribbon -->
+          <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-gold via-neon to-gold"></div>
+
+          <h3 class="text-xl font-bold text-white mb-2">PDF Gabriel — Método Completo</h3>
+          <p class="text-sm text-dark-400 mb-8">Tudo que você precisa para dominar vendas</p>
+
+          <!-- What's included -->
+          <div class="space-y-3 text-left mb-8">
+            {[
+              "PDF Gabriel — Edição Completa (180+ páginas)",
+              "Checklist de Prospecção Diária (Bônus)",
+              "Pack de 50 Scripts de WhatsApp (Bônus)",
+              "Masterclass: Vendas pelo Instagram (Bônus)",
+              "Atualizações gratuitas para sempre",
+              "Suporte via e-mail por 30 dias",
+            ].map((item) => (
+              <div class="flex items-center gap-3">
+                <CheckCircle className="w-5 h-5 text-neon flex-shrink-0" />
+                <span class="text-sm text-dark-300">{item}</span>
+              </div>
+            ))}
+          </div>
+
+          <!-- Pricing -->
+          <div class="mb-8">
+            <p class="text-dark-600 line-through text-lg mb-1">De R$ 2.000,00</p>
+            <div class="flex items-baseline justify-center gap-2">
+              <span class="text-dark-400 text-base">Por apenas</span>
+            </div>
+            <div class="flex items-baseline justify-center gap-1 mt-1">
+              <span class="text-2xl font-bold text-white">12x de</span>
+              <span class="text-5xl md:text-6xl font-black text-neon">R$ 49</span>
+              <span class="text-lg text-dark-400">,90</span>
+            </div>
+            <p class="text-sm text-dark-400 mt-2">ou R$ 499,00 à vista</p>
+          </div>
+
+          <!-- CTA Button -->
+          <a
+            href="#"
+            class="btn-cta block w-full py-5 text-lg md:text-xl tracking-wide animate-pulse-glow mb-6"
+          >
+            QUERO GARANTIR MINHA CÓPIA AGORA
+          </a>
+
+          <!-- Guarantee -->
+          <div class="flex items-center justify-center gap-3 p-4 rounded-xl bg-dark-950/50 border border-gold/10">
+            <Shield className="w-8 h-8 text-gold flex-shrink-0" />
+            <div class="text-left">
+              <p class="text-sm font-bold text-white">Garantia de 7 Dias</p>
+              <p class="text-xs text-dark-400">Não gostou? Devolvemos 100% do seu dinheiro. Sem perguntas. O risco é todo nosso.</p>
+            </div>
+          </div>
+
+          <!-- Trust icons -->
+          <div class="flex items-center justify-center gap-4 mt-6 text-xs text-dark-600">
+            <span class="flex items-center gap-1"><Lock className="w-3 h-3" /> Pagamento Seguro</span>
+            <span class="flex items-center gap-1"><Zap className="w-3 h-3" /> Acesso Imediato</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl mx-auto"></div>
+
+  <!-- ==================== FAQ ==================== -->
+  <section id="faq" class="py-20 md:py-28 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 md:mb-16">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-gold/10 text-gold text-xs font-semibold tracking-wider mb-4">
+          DÚVIDAS?
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+          Perguntas <span class="text-gradient-gold">Frequentes</span>
+        </h2>
+        <p class="text-dark-400 text-base md:text-lg max-w-2xl mx-auto">
+          Se sua dúvida não estiver aqui, nos envie um e-mail e responderemos em até 24 horas.
+        </p>
+      </div>
+
+      <FaqAccordion client:visible />
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-dark-800 py-10 md:py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center">
+            <span class="text-dark-950 font-black text-xs">PG</span>
+          </div>
+          <span class="text-base font-bold text-white">PDF <span class="text-gradient-gold">Gabriel</span></span>
+        </div>
+
+        <!-- Links -->
+        <div class="flex items-center gap-6 text-sm text-dark-400">
+          <a href="#" class="hover:text-gold transition-colors">Termos de Uso</a>
+          <a href="#" class="hover:text-gold transition-colors">Política de Privacidade</a>
+          <a href="#" class="flex items-center gap-1 hover:text-gold transition-colors">
+            <Mail className="w-3.5 h-3.5" /> Suporte
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-dark-800/50 text-center">
+        <p class="text-xs text-dark-600">
+          © 2024 PDF Gabriel. Todos os direitos reservados. Este produto não garante a obtenção de resultados. Qualquer referência ao desempenho de uma estratégia não deve ser interpretada como uma garantia de resultados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile CTA (React Island) -->
+  <MobileCta client:load />
+
+</Layout>
